@@ -228,7 +228,12 @@
     <Extension>fa</Extension>
     <Extension>fna</Extension>
     <Extension>faa</Extension>
-    <Extension>fsa</Extension>
+  </FileFormat>
+  
+    <FileFormat ID="2" Name="FASTQ Format" PUID="BYUdev/2">
+    <InternalSignatureID>2</InternalSignatureID>
+    <Extension>fastq</Extension>
+    <Extension>fq</Extension>
   </FileFormat>
 
 </FileFormatCollection></FFSignatureFile>
