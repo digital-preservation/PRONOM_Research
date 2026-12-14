@@ -228,6 +228,8 @@
     <Extension>fa</Extension>
     <Extension>fna</Extension>
     <Extension>faa</Extension>
+    <Extension>fsa</Extension>
+    <Extension>seq</Extension>
   </FileFormat>
   
     <FileFormat ID="2" Name="FASTQ Format" PUID="BYUdev/2">
