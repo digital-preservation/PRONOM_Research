@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<FFSignatureFile xmlns="http://www.nationalarchives.gov.uk/pronom/SignatureFile" Version="1" DateCreated="2026-12-01">
+  <InternalSignatureCollection>
+    <InternalSignature ID="1" Specificity="Specific">
+      <ByteSequence Reference="BOF" Sequence="{0-4095}7B" MinOffset="0" MaxOffset="4095"/>
+      <ByteSequence Reference="VAR" Sequence="22736368656D615F76657273696F6E223A(2031|31)(2C|7D)" MinOffset="" MaxOffset=""/>
+      <ByteSequence Reference="VAR" Sequence="22626C6F636B7322{0-16}3A{0-16}5B*5D" MinOffset="" MaxOffset=""/>
+      <ByteSequence Reference="VAR" Sequence="226368617261637465727322{0-16}3A{0-16}5B*5D" MinOffset="" MaxOffset=""/>
+      <ByteSequence Reference="VAR" Sequence="227363656E655F6D65746122{0-16}3A{0-16}7B*7D" MinOffset="" MaxOffset=""/>
+      <ByteSequence Reference="VAR" Sequence="226E6172726174696F6E22{0-16}3A{0-16}7B*7D" MinOffset="" MaxOffset=""/>
+      <ByteSequence Reference="VAR" Sequence="226E61727261746F725F766F69636522{0-16}3A{0-16}22*22" MinOffset="" MaxOffset=""/>
+      <ByteSequence Reference="VAR" Sequence="2270726F6E756E63696174696F6E5F6F766572726964657322{0-16}3A{0-16}5B*5D" MinOffset="" MaxOffset=""/>
+      <ByteSequence Reference="EOF" Sequence="7D{0-4095}" MinOffset="0" MaxOffset="4095"/>
+    </InternalSignature>
+  </InternalSignatureCollection>
+  <!-- Standalone research fixture. local/storyloom-1 is an unassigned test identifier. -->
+  <FileFormatCollection>
+    <FileFormat ID="1" Name="Story Loom screenplay project (UTF-8, native writer)" PUID="local/storyloom-1" Version="1" MIMEType="" FormatType="structured text">
+      <InternalSignatureID>1</InternalSignatureID>
+      <Extension>storyloom</Extension>
+    </FileFormat>
+  </FileFormatCollection>
+</FFSignatureFile>
